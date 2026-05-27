@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escape Room 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <section id="overlay">
+    <p class="tag">Three.js • Escape Game</p>
+    <h1>Escape Room 3D</h1>
+    <p>Explore la pièce, trouve la clé et découvre le code de la porte.</p>
+
+    <div class="hud">
+      <span>Clé : <strong id="keyStatus">non</strong></span>
+      <span>Code : <strong id="codeStatus">non validé</strong></span>
+      <span>Temps : <strong id="timer">0.0s</strong></span>
+    </div>
+
+    <div class="code-box">
+      <input id="codeInput" type="text" maxlength="3" placeholder="Code à 3 chiffres" />
+      <button id="validateCodeBtn">Valider</button>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Démarrer</button>
+      <button id="restartBtn">Recommencer</button>
+    </div>
+
+    <p class="help">Déplacement : ZQSD/WASD ou flèches • Clique sur les objets en 3D.</p>
+    <p id="message">Clique sur Démarrer.</p>
+  </section>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

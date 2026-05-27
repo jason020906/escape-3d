@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #080a12;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#overlay {
+  position: fixed;
+  z-index: 5;
+  top: 20px;
+  left: 20px;
+  width: min(380px, calc(100vw - 40px));
+  padding: 20px;
+  border-radius: 22px;
+  background: rgba(8, 10, 18, 0.78);
+  border: 1px solid rgba(255,255,255,0.16);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 22px 70px rgba(0,0,0,0.38);
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.12);
+  color: #fed7aa;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.7rem);
+}
+
+.hud {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.hud span {
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.1);
+}
+
+.code-box {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input {
+  min-width: 0;
+  padding: 12px;
+  border: 0;
+  border-radius: 13px;
+  outline: none;
+}
+
+button {
+  border: 0;
+  border-radius: 13px;
+  padding: 12px 15px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #1c1917;
+  background: #fdba74;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.help {
+  color: #e5e7eb;
+  line-height: 1.45;
+}
+
+#message {
+  min-height: 42px;
+  color: #bbf7d0;
+  font-weight: bold;
+}
